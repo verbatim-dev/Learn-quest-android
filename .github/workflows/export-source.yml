@@ -1,0 +1,24 @@
+
+name: Export LearnQuest Source
+
+on:
+  workflow_dispatch:
+
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Extract Android source
+        run: |
+          mkdir extracted
+          unzip -q LearnQuest-Android-Project.zip -d extracted
+          find extracted -type f
+
+      - name: Upload extracted source
+        uses: actions/upload-artifact@v4
+        with:
+          name: LearnQuest-Source
+          path: extracted/
+          
