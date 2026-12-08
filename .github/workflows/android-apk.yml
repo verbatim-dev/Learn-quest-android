@@ -7,10 +7,11 @@ on:
         description: "Choose LearnQuest version"
         required: true
         type: choice
-        default: LearnQuest-Android-v0.3.0.zip
-        options:
-          - LearnQuest-Android-v0.3.0.zip
-          - LearnQuest-Android-Project.zip
+        default: LearnQuest-Android-v0.4.0.zip
+options:
+  - LearnQuest-Android-v0.4.0.zip
+  - LearnQuest-Android-v0.3.0.zip
+  - LearnQuest-Android-Project.zip
   push:
     branches:
       - main
