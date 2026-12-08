@@ -63,7 +63,11 @@ jobs:
           fi
           echo "PROJECT_DIR=$(dirname "$SETTINGS")" >> "$GITHUB_ENV"
 
-      - name: Build debug APK
+      -       - name: Build debug APK
+        env:
+          SUPABASE_URL: ${{ vars.SUPABASE_URL }}
+          SUPABASE_PUBLISHABLE_KEY: ${{ vars.SUPABASE_PUBLISHABLE_KEY }}
+        run: gradle -p "$PROJECT_DIR" assembleDebug
         run: gradle -p "$PROJECT_DIR" assembleDebug
 
       - name: Upload APK
