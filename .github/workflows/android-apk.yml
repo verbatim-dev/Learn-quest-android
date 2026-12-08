@@ -48,7 +48,7 @@ jobs:
 
       - name: Extract selected Android project
         env:
-          ZIP_FILE: ${{ inputs.project_zip || 'LearnQuest-Android-v0.3.0.zip' }}
+          ZIP_FILE: ${{ inputs.project_zip || 'LearnQuest-Android-v0.4.0.zip' }}
         run: |
           if [ ! -f "$ZIP_FILE" ]; then
             echo "Selected ZIP not found: $ZIP_FILE"
