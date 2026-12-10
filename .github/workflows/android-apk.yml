@@ -11,6 +11,7 @@ on:
         default: LearnQuest-Android-v0.4.0.zip
         
         options:
+          - LearnQuest-Android-Native-v0.6.0.zip
           - LearnQuest-Android-Native-v0.5.0.zip
           - LearnQuest-Android-v0.4.0.zip
           - LearnQuest-Android-v0.3.0.zip
