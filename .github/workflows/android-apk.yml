@@ -8,7 +8,7 @@ on:
         description: "Choose LearnQuest version"
         required: true
         type: choice
-        default: LearnQuest-Android-v0.4.0.zip
+        default: LearnQuest-Android-Native-v0.6.0.zip
         
         options:
           - LearnQuest-Android-Native-v0.6.0.zip
